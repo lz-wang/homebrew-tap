@@ -1,29 +1,29 @@
 class MediaCenter < Formula
   desc "Local media library server with a WebUI and Jellyfin-compatible API"
   homepage "https://github.com/lz-wang/homebrew-tap"
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.5.0/media-center_0.5.0_darwin_arm64.tar.gz"
-      sha256 "c5c13da08f5ca93a0a960844240e24c208fbad5f5bd44ff5d5c5494387c4bbcf"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.6.0/media-center_0.6.0_darwin_arm64.tar.gz"
+      sha256 "f7610ee9f57b0eb3eda2ececc54fc3f8e9b7770585a2ee2468e906ff1e3b65ee"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.5.0/media-center_0.5.0_darwin_amd64.tar.gz"
-      sha256 "982a03edb0340ab18193da15f266edf238a369d7ed72dc2ed1c27222bff8230f"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.6.0/media-center_0.6.0_darwin_amd64.tar.gz"
+      sha256 "c29e68fa818f6f6accee769c04e1df07727a5225e042fadfd392a0225d168e81"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.5.0/media-center_0.5.0_linux_arm64.tar.gz"
-      sha256 "49410136b5723cca97460fa56c4ddc71a7fad2972c78b10f4caf2f53a5683942"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.6.0/media-center_0.6.0_linux_arm64.tar.gz"
+      sha256 "1c91baeb927073e69df430636a0bbc29f92c0ee3c681b548babae2e04f0011f6"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.5.0/media-center_0.5.0_linux_amd64.tar.gz"
-      sha256 "d2ad825d34275447a4dbf06c187a63153a0e0b77d11c716883099944050d7759"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.6.0/media-center_0.6.0_linux_amd64.tar.gz"
+      sha256 "123e51d6112894d2b6403794e9ae665dc6df94e6f1790382a3336b2785ec54bc"
     end
   end
 
