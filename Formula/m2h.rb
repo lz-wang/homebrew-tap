@@ -1,29 +1,29 @@
 class M2h < Formula
   desc "Convert and preview Markdown"
   homepage "https://github.com/lz-wang/m2h"
-  license "MIT"
+  license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.32.0/m2h_0.32.0_darwin_arm64.tar.gz"
-      sha256 "f2a304d979bf42dd94a697149c26b58b82f5653e03931b52747f9bb30a874ec2"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.32.1/m2h_0.32.1_darwin_arm64.tar.gz"
+      sha256 "69418b59873807484af5e24ac3187dc717e7a33ccadc891415eb441e6981df31"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.32.0/m2h_0.32.0_darwin_amd64.tar.gz"
-      sha256 "6ed93642a4430e7aaa9757b8751de0119025ef040ba586457109fcbb300a3360"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.32.1/m2h_0.32.1_darwin_amd64.tar.gz"
+      sha256 "058f77a65f683846e5d1a19c89fbfed26709d173e3220eb6e1271202dfeb5ed7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.32.0/m2h_0.32.0_linux_arm64.tar.gz"
-      sha256 "5a70f84d7bdaaf8bb4cbfe321a06ae517d0ea8fda69b06a72798a31ba4876341"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.32.1/m2h_0.32.1_linux_arm64.tar.gz"
+      sha256 "6e9e779157baef2725aa0a88377f6f573db9d3980b1c32cc2c90464733aa8d1a"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.32.0/m2h_0.32.0_linux_amd64.tar.gz"
-      sha256 "f90e904ae8958f66eff7e78e0770f41c4e43b6819077ffb053a499fe2ee3d831"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.32.1/m2h_0.32.1_linux_amd64.tar.gz"
+      sha256 "a8334ab3c0f15e676f86126e277f5bb618c26453fb72efac971814ffeb04adcf"
     end
   end
 
