@@ -1,29 +1,29 @@
 class HomelabPanel < Formula
   desc "Lightweight dashboard for personal homelabs"
   homepage "https://github.com/lz-wang/homelab-panel"
-  license "MIT"
+  license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.5.1/homelab-panel_0.5.1_darwin_arm64.tar.gz"
-      sha256 "8d532a39924aedb9b431904e015df4e8f7506593a36290e7a6e5544514211b24"
+      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.6.0/homelab-panel_0.6.0_darwin_arm64.tar.gz"
+      sha256 "a7e15a9329272da47a2065ce0f0e4f0490c48ee44f087353c2f766673427db52"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.5.1/homelab-panel_0.5.1_darwin_amd64.tar.gz"
-      sha256 "0397a0a94ef87c2bd872cc5e217fad8352e151814be0c15940ad769c67074b60"
+      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.6.0/homelab-panel_0.6.0_darwin_amd64.tar.gz"
+      sha256 "c123a5410f8d84f4b72ed6e90b6624c016dd92eadeaeb047a6bbb5699dfc8d31"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.5.1/homelab-panel_0.5.1_linux_arm64.tar.gz"
-      sha256 "27ae54a32072c5c7924d0f0b3a7259d93ba9505b0017528eabc11469a7de62b9"
+      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.6.0/homelab-panel_0.6.0_linux_arm64.tar.gz"
+      sha256 "2053ed784210740f30266a9b805ffde2d4f5e1e37409d48b66e2ce63cfd78b19"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.5.1/homelab-panel_0.5.1_linux_amd64.tar.gz"
-      sha256 "99a32196646027b599b3387134da5dc1487265464100af2d535d5b3eb83725cc"
+      url "https://github.com/lz-wang/homelab-panel/releases/download/v0.6.0/homelab-panel_0.6.0_linux_amd64.tar.gz"
+      sha256 "1fd772c6dc3a7c771f2f50ed2697d9e2f6ebfec368345ab6b8fd79a22912d8de"
     end
   end
 
@@ -32,6 +32,6 @@ class HomelabPanel < Formula
   end
 
   test do
-    assert_match "0.5.1", shell_output("#{bin}/homelab-panel version")
+    assert_match "0.6.0", shell_output("#{bin}/homelab-panel version")
   end
 end
