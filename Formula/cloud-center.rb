@@ -1,29 +1,29 @@
 class CloudCenter < Formula
   desc "Monitor homelab nodes and run tasks"
   homepage "https://github.com/lz-wang/homebrew-tap"
-  version "0.4"
+  version "0.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.4/cloud-center_0.4_darwin_arm64.tar.gz"
-      sha256 "0d6499a5f0e6761937d3223fb11bcfe1c11b30a055f9135c823fb8a3c2da1493"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.5/cloud-center_0.5_darwin_arm64.tar.gz"
+      sha256 "013e74f463b4ec057a251fd3e5d24d5cfe9e1a12f65800b7a58ca801f5ce9aeb"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.4/cloud-center_0.4_darwin_amd64.tar.gz"
-      sha256 "c4bd2faf9a8c1277673f3b8e5834625eb3a4c3a46d24541be4de6bbaa648839d"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.5/cloud-center_0.5_darwin_amd64.tar.gz"
+      sha256 "e3c7cbcae32b3b801b7830f746d7627672acddb80f5212792fcb66f5f7b98e12"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.4/cloud-center_0.4_linux_arm64.tar.gz"
-      sha256 "8a307df6005cbfeef6932a4e227449ad70ad2664a02bf525712c3fddab9ce3d9"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.5/cloud-center_0.5_linux_arm64.tar.gz"
+      sha256 "7a48cfcd0b9055b68402883b5897801ceb958472288fe91a71fabdc11c355603"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.4/cloud-center_0.4_linux_amd64.tar.gz"
-      sha256 "4fa1407678e1c2bda94afd08bb77e23ef2bb5fc1ec6dbfa5ea41dd6a7eea284d"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/cloud-center-v0.5/cloud-center_0.5_linux_amd64.tar.gz"
+      sha256 "246ac9102466a39ffcdce836a8f01aff856baf5fecb50d0aa4e75bf95ebe7419"
     end
   end
 
