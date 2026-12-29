@@ -1,29 +1,29 @@
 class Tinysync < Formula
   desc "File sync server for HomeLab with WebDAV, S3 and SFTP sources"
   homepage "https://github.com/lz-wang/tinysync"
-  license "MIT"
+  license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.17.0/tinysync_0.17.0_darwin_arm64.tar.gz"
-      sha256 "94b4caa2fad45b80628c3d63f22901ba7643cc9ada14493cd33c868995064740"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_darwin_arm64.tar.gz"
+      sha256 "3f5032044ae50b030304400e7a5b82bebe3dc8925025f63cdb328c7491cbbe7e"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.17.0/tinysync_0.17.0_darwin_amd64.tar.gz"
-      sha256 "51e193e7219c1bcc71b95b62beb65403d317343a82b4d71ada77e654b8b661f0"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_darwin_amd64.tar.gz"
+      sha256 "4a4fc75f982136a53b6188a8ee9f7b43aaf7cfabc9959b9bc08c72e2d56aa512"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.17.0/tinysync_0.17.0_linux_arm64.tar.gz"
-      sha256 "4d0a58d4c5d27e65b85db0e05bd430b475c62ecabcf1326abbaaede536b819e5"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_linux_arm64.tar.gz"
+      sha256 "1e52e1cb06357e8c96f2505ab4bc02c9f679100e8eefc4cc7130ae0af01bb0e3"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.17.0/tinysync_0.17.0_linux_amd64.tar.gz"
-      sha256 "ade375f0e42e8aeeffb956d406292f04ebc910d7061552486b2d0879df018541"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_linux_amd64.tar.gz"
+      sha256 "28b0423cc982049bb66dc57eebb80631f1359639eb6bed92baba9cdaa9f2868c"
     end
   end
 
