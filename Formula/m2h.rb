@@ -5,25 +5,25 @@ class M2h < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.33.0/m2h_0.33.0_darwin_arm64.tar.gz"
-      sha256 "5cf5abfb74a40ec50170eeeebb9972c0bcf2c90460282d96a5eada182f94e8a1"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.34.0/m2h_0.34.0_darwin_arm64.tar.gz"
+      sha256 "bced982e348fb73c716e3ebebeaf3356d7a46ff77bd75abd7fb0f213e0973d86"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.33.0/m2h_0.33.0_darwin_amd64.tar.gz"
-      sha256 "6bc2cd2fc640e776794cec09129a8b97d04eb4e3da12f6e12e38879173f4d184"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.34.0/m2h_0.34.0_darwin_amd64.tar.gz"
+      sha256 "1e296dfcad5eba20a40abd030069a4ed4a72bb14e60baa5bdc4335dce7dcda77"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.33.0/m2h_0.33.0_linux_arm64.tar.gz"
-      sha256 "034d248feab7aa31e18ad873f84ec728e661adaeaa88741877753b9e86aa839a"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.34.0/m2h_0.34.0_linux_arm64.tar.gz"
+      sha256 "f7ecfe737947cbc3150125407852203163ff0278635321f81ca1e16131d6591e"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/m2h/releases/download/v0.33.0/m2h_0.33.0_linux_amd64.tar.gz"
-      sha256 "ff5b1ac69b63f1489bb0074ef04935777c7030b6e06e5ff6b25386695c393cd8"
+      url "https://github.com/lz-wang/m2h/releases/download/v0.34.0/m2h_0.34.0_linux_amd64.tar.gz"
+      sha256 "5e43d0d25e91d25130160ad2d3883aded3d36cbac0ef26878dc4620f5f8da491"
     end
   end
 
