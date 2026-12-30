@@ -2,25 +2,25 @@ class Pve < Formula
   desc "Personal HomeLab Proxmox VE CLI"
   homepage "https://github.com/lz-wang/pve-cli"
   license :cannot_represent
-  version "3.6.0"
+  version "3.6.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.0/pve-v3.6.0-darwin-arm64"
-      sha256 "b76a61062aa730b4183a5d73aceb1bcb3118019dbae237d8e9dca2d7905f3760"
+      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.1/pve-v3.6.1-darwin-arm64"
+      sha256 "2450019f132250f0f7ac0aa711668a8d3f21f102894fd43d152ce8cc4755951d"
     else
-      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.0/pve-v3.6.0-darwin-amd64"
-      sha256 "4600143d8e3145e20a820eb6ee46d38b1468730002ae662cf434a05ba7fa510b"
+      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.1/pve-v3.6.1-darwin-amd64"
+      sha256 "37e9b5d3ad79f129e7f568f5338e6e5a2fdd8327edd812f2120e4f28f99949af"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.0/pve-v3.6.0-linux-arm64"
-      sha256 "de0af9f9c964f4489ad676252b55443b865c888e655b96caf6832debae6fd6e2"
+      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.1/pve-v3.6.1-linux-arm64"
+      sha256 "9e5933cb642c64feee84e0fc3ee4a35f10ab5ce379b9165d8f7c1426aab2c711"
     else
-      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.0/pve-v3.6.0-linux-amd64"
-      sha256 "5eeb1588e0fd545dc2bf81ad54f25a73f7257ffadbd3a6ff31155694fb5e7518"
+      url "https://github.com/lz-wang/pve-cli/releases/download/v3.6.1/pve-v3.6.1-linux-amd64"
+      sha256 "a538c79c76a4c33f1401ac0cc6c759c42a7b8c90a6213a777c14d9dac87604a9"
     end
   end
 
@@ -31,6 +31,6 @@ class Pve < Formula
   end
 
   test do
-    assert_match "v3.6.0", shell_output("#{bin}/pve version -o json")
+    assert_match "v3.6.1", shell_output("#{bin}/pve version -o json")
   end
 end
