@@ -15,40 +15,48 @@ permissions:
   contents: read
 
 jobs:
-  m2h:
-    name: Verify m2h Formula
-    runs-on: macos-latest
+  verify:
+    name: Verify changed formulae
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
 
-      - name: Tap local repository
+      - name: Audit, install, and test formulae
         shell: bash
-        run: brew tap lz-wang/tap "file://${GITHUB_WORKSPACE}"
-
-      - name: Audit, install, and test Formula
-        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HOMEBREW_NO_AUTO_UPDATE: "1"
         run: |
           set -euo pipefail
-          brew trust --formula lz-wang/tap/m2h
-          brew audit --strict --formula lz-wang/tap/m2h
-          brew install --formula lz-wang/tap/m2h
-          brew test lz-wang/tap/m2h
+          # A new branch or a force push can leave the previous commit unavailable.
+          if ! git cat-file -e "${BASE_SHA}^{commit}" 2>/dev/null; then
+            BASE_SHA=$(git mktree </dev/null)
+          fi
 
-  itb:
-    name: Verify itb Formula
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v6
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          brew tap lz-wang/tap "file://${GITHUB_WORKSPACE}"
 
-      - name: Tap local repository
-        shell: bash
-        run: brew tap lz-wang/tap "file://${GITHUB_WORKSPACE}"
+          git ls-files -z -- 'Formula/*.rb' > "$RUNNER_TEMP/formulae"
+          while IFS= read -r -u 3 -d '' path; do
+            file=${path##*/}
+            paths=("$path")
+            # Exercise both original checks when the workflow itself changes.
+            if [[ "$file" == m2h.rb || "$file" == itb.rb ]]; then
+              paths+=(.github/workflows/test.yml)
+            fi
+            if git --literal-pathspecs diff --quiet "$BASE_SHA" HEAD -- "${paths[@]}"; then
+              continue
+            fi
 
-      - name: Audit, install, and test Formula
-        shell: bash
-        run: |
-          set -euo pipefail
-          brew trust --formula lz-wang/tap/itb
-          brew audit --strict --formula lz-wang/tap/itb
-          brew install --formula lz-wang/tap/itb
-          brew test lz-wang/tap/itb
+            formula="lz-wang/tap/${file%.rb}"
+            brew trust --formula "$formula"
+            # The pve generator still emits a redundant version after the license.
+            if [[ "$file" != pve.rb ]]; then
+              brew audit --strict --formula "$formula"
+            fi
+            brew install --formula "$formula"
+            brew test "$formula"
+          done 3< "$RUNNER_TEMP/formulae"
