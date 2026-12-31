@@ -5,25 +5,25 @@ class Tinysync < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_darwin_arm64.tar.gz"
-      sha256 "3f5032044ae50b030304400e7a5b82bebe3dc8925025f63cdb328c7491cbbe7e"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.19.0/tinysync_0.19.0_darwin_arm64.tar.gz"
+      sha256 "c8b489099d483e87fd163e1c3bbdcfec2158f31ca22ce0ea1921fd9954f31e7a"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_darwin_amd64.tar.gz"
-      sha256 "4a4fc75f982136a53b6188a8ee9f7b43aaf7cfabc9959b9bc08c72e2d56aa512"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.19.0/tinysync_0.19.0_darwin_amd64.tar.gz"
+      sha256 "9e9c1701c651024cfe28a9e0f4b62431e7e946501bedef9080b7ffa976137240"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_linux_arm64.tar.gz"
-      sha256 "1e52e1cb06357e8c96f2505ab4bc02c9f679100e8eefc4cc7130ae0af01bb0e3"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.19.0/tinysync_0.19.0_linux_arm64.tar.gz"
+      sha256 "8b9ba04dd6f02eb0eb7538399b112ac64c9cf98d964284f634712c9e31ab5286"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/tinysync/releases/download/v0.18.0/tinysync_0.18.0_linux_amd64.tar.gz"
-      sha256 "28b0423cc982049bb66dc57eebb80631f1359639eb6bed92baba9cdaa9f2868c"
+      url "https://github.com/lz-wang/tinysync/releases/download/v0.19.0/tinysync_0.19.0_linux_amd64.tar.gz"
+      sha256 "e8452a5e50ac170083e853c599e2725e44cc61c9b40a0750254457413223d0fc"
     end
   end
 
