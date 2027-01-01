@@ -1,29 +1,29 @@
 class MediaCenter < Formula
   desc "Local media library server with a WebUI and Jellyfin-compatible API"
   homepage "https://github.com/lz-wang/homebrew-tap"
-  version "0.10.0"
+  version "0.10.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.0/media-center_0.10.0_darwin_arm64.tar.gz"
-      sha256 "5dcea9b592eab0d9ccde3780748ce74d95658849f0c2a2896e9e4242de90f9b3"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.1/media-center_0.10.1_darwin_arm64.tar.gz"
+      sha256 "658bfbd497078a6e8c8d8a911fcc5842ab69655e89942fadcf6f2b4e59b00e16"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.0/media-center_0.10.0_darwin_amd64.tar.gz"
-      sha256 "e3b9adccb76e282d14eb841bdd88aa7b93d0702f27890991a4c9af36a0531912"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.1/media-center_0.10.1_darwin_amd64.tar.gz"
+      sha256 "f84791fb1bf885ff7a8ac5be1e382b61da2ace183058fa33923009070224dc17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.0/media-center_0.10.0_linux_arm64.tar.gz"
-      sha256 "c1374867de8e49992c7b9a940be9ecb2128b851d7e19bce6638a22ff4d975961"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.1/media-center_0.10.1_linux_arm64.tar.gz"
+      sha256 "f249255a3ec3691214251484958c00ed7d981cf5a2793c2c38f73e8fa4f0e8db"
     end
 
     on_intel do
-      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.0/media-center_0.10.0_linux_amd64.tar.gz"
-      sha256 "e6e3615ba868e88016e82c345193fb2c6b82f0f81630061bbdb91324eb04cb08"
+      url "https://github.com/lz-wang/homebrew-tap/releases/download/media-center-v0.10.1/media-center_0.10.1_linux_amd64.tar.gz"
+      sha256 "fb3a7654403d5874af27700fbe3c229ff344520dbb86b773859f9558be048330"
     end
   end
 
